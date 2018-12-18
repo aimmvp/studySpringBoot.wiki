@@ -4,3 +4,6 @@ Welcome to the studySpringBoot wiki!
 
 ### Setting VSC for Java
   - https://code.visualstudio.com/docs/java/java-tutorial
+
+### Install Maven
+  - https://maven.apache.org/install
